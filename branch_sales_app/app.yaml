@@ -1,0 +1,15 @@
+command: ["streamlit", "run", "app.py"]
+
+env:
+  - name: DATABRICKS_WAREHOUSE_ID
+    valueFrom: sql-warehouse
+  - name: BRANCHES_TABLE
+    valueFrom: table
+  - name: CHANNEL_DAILY_TABLE
+    valueFrom: table-2
+  - name: DAILY_OPERATIONS_TABLE
+    valueFrom: table-3
+  - name: ITEM_MONTHLY_SALES_TABLE
+    valueFrom: table-4
+  - name: MENU_ITEMS_TABLE
+    valueFrom: table-5
